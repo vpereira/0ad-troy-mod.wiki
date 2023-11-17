@@ -6,7 +6,6 @@ The Trojans, renowned for their involvement in the legendary Trojan War, are a c
 ## Special Features
 - **Mighty Walls**: Unique ability to build more robust and higher walls than other civilizations.
 - **Royal Favor**: Access to unique heroes like Hector and Paris, each with special abilities.
-- **Trojan Horse**: A unique ability to construct a deceptive wooden horse that can be used in certain missions.
 
 ## Units
 - **Trojan Archers**: Elite archers with superior range and accuracy.
