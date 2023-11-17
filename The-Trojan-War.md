@@ -38,12 +38,11 @@
 - Diplomatic elements, like seeking alliances with nearby cities or factions.
 
 ### Multiplayer Elements
-- Allow players to choose sides and play out different "what-if" scenarios.
+- Allow players to choose sides
+- Number of Players: Max 4 players (including Petra bots)
 - Implement balance to ensure both sides are challenging and fun to play.
 
 ### Technical Considerations
 - Ensure historical accuracy where possible, but allow for some creative liberties for gameplay.
 - Utilize the open-source nature of 0 A.D. to incorporate community feedback and improvements.
-
-Remember, since 0 A.D. is an open-source game, you can also gather ideas, feedback, and even contributions from the community. This scenario has the potential to be both educational and incredibly immersive, capturing the epic scale of the Trojan War.
 
