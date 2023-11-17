@@ -22,6 +22,8 @@ The Greeks, known for their diverse city-states and unparalleled prowess in both
 - **Hellenistic Warfare**: Enhances the combat effectiveness of infantry units.
 - **Athenian Wisdom**: Improves research speed and grants access to unique technologies.
 - **Trireme Mastery**: Boosts naval unit performance and unlocks advanced naval tactics.
+- **Trojan Horse**: A unique ability to construct a deceptive wooden horse that can be used in certain missions.
+
 
 ## Heroes
 - **Achilles**: The legendary warrior whose presence on the battlefield inspires troops and terrifies enemies.
